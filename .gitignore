@@ -1,0 +1,8 @@
+# Sandbox artifacts
+.sandbox/
+.sandbox-home/
+.sandbox*
+.idea
+
+# Compiled binary
+/test_app_deploy
