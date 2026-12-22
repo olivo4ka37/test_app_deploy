@@ -25,7 +25,8 @@ func main() {
 	mux.HandleFunc("GET /random/{n}", randomHandler)
 
 	const addr = ":8080"
-	log.Printf("github app started on http://localhost%s", addr)
+	log.Printf("github app started on http://localhost%s\n", addr)
+	log.Printf("It is new fucking disgusting bracn\n")
 
 	if err := http.ListenAndServe(addr, mux); err != nil {
 		log.Fatalf("server stopped: %v", err)
