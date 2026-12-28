@@ -25,6 +25,7 @@ func main() {
 	mux.HandleFunc("GET /random/{n}", randomHandler)
 
 	const addr = ":8080"
+	log.Printf("test deploy packages on 28.12")
 	log.Printf("github app started on http://localhost%s", addr)
 
 	if err := http.ListenAndServe(addr, mux); err != nil {
